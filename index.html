@@ -682,6 +682,60 @@ body:not(.trinity-theme):not(.magnificat-theme){--light:#F4F1EA;--light-text:#1A
 .home-preview-head h2{font-size:clamp(22px,3vw,28px);margin:0;color:var(--light-text);}
 .home-preview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
 .page-shop .mk-shop-block{padding-top:clamp(32px,4vw,48px);}
+/* —— leestones.com style (MUSASHI content) —— */
+body.ls-theme{background:#fff;color:#2c2c2c;}
+body.ls-theme::before,body.ls-theme::after{display:none;}
+body.ls-theme .mouse-glow{display:none;}
+body.ls-theme nav{background:#fff;border-bottom:1px solid #eaeaea;box-shadow:0 2px 12px rgba(0,0,0,.04);backdrop-filter:none;}
+body.ls-theme nav.scrolled{background:#fff;}
+body.ls-theme .nav-links a{color:#1a1a1a;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;padding:10px 14px;border-radius:0;}
+body.ls-theme .nav-links a:hover,body.ls-theme .nav-links a.active{color:#00a8cc;}
+body.ls-theme .brand-text{color:#555;font-size:10px;text-transform:uppercase;letter-spacing:.14em;}
+body.ls-theme .nav-cart,body.ls-theme .nav-util .btn-nav-inq{font-size:11px;text-transform:uppercase;letter-spacing:.08em;}
+body.ls-theme .nav-links .nav-shop{color:#00a8cc;}
+body.ls-theme #page-home .page{animation:none;}
+.ls-hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:#0a0a0a;}
+.ls-hero-bg{position:absolute;inset:0;z-index:0;}
+.ls-hero-bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.05);filter:brightness(.55);animation:ls-kenburns 22s ease-in-out infinite alternate;}
+@keyframes ls-kenburns{to{transform:scale(1.12);}}
+.ls-hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.55));}
+.ls-hero-inner{position:relative;z-index:2;padding:120px 24px 80px;max-width:920px;}
+.ls-hero h1{font-family:'Sora','Noto Sans KR',sans-serif;font-size:clamp(32px,5.5vw,58px);font-weight:800;line-height:1.15;color:#fff;text-transform:uppercase;letter-spacing:.02em;margin:0;}
+.ls-hero h1 em{font-style:normal;color:#fff;display:block;}
+.ls-hero-sub{margin-top:28px;font-size:clamp(13px,2vw,16px);color:rgba(255,255,255,.82);letter-spacing:.08em;}
+.ls-hero-line{display:inline-block;width:48px;height:3px;background:#f4c542;margin:22px auto 0;border-radius:2px;}
+.ls-priority{background:#fff;text-align:center;padding:clamp(72px,10vw,110px) 24px;}
+.ls-priority h2{font-family:Georgia,'Playfair Display',serif;font-style:italic;font-weight:700;font-size:clamp(22px,3.2vw,32px);color:#c9a227;text-transform:uppercase;letter-spacing:.06em;margin:0;}
+.ls-priority .rule{width:80px;height:2px;background:#c9a227;margin:18px auto 28px;}
+.ls-priority .lead{font-family:Georgia,'Playfair Display',serif;font-style:italic;color:#c9a227;font-size:clamp(20px,2.8vw,30px);line-height:1.55;margin-bottom:16px;}
+.ls-priority p{color:#b8956a;font-size:15px;line-height:1.85;max-width:640px;margin:0 auto 12px;}
+.ls-cta-btn{display:inline-flex;align-items:center;gap:10px;margin-top:32px;padding:16px 36px;background:#e85d7a;border:none;border-radius:4px;color:#fff;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 8px 28px rgba(232,93,122,.35);transition:.25s;}
+.ls-cta-btn:hover{transform:translateY(-2px);background:#d94d6a;}
+.ls-stars{margin-top:48px;color:#c9a227;font-size:28px;letter-spacing:6px;}
+.ls-portfolio{background:#fafafa;padding:clamp(56px,8vw,88px) 0 clamp(72px,10vw,100px);}
+.ls-portfolio-head{text-align:center;margin-bottom:40px;}
+.ls-portfolio-head h2{font-family:'Sora',sans-serif;font-size:clamp(26px,3.5vw,38px);font-weight:800;color:#1a1a1a;margin:0;text-transform:capitalize;}
+.ls-portfolio-head p{margin-top:12px;color:#888;font-size:14px;}
+.ls-portfolio-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+.ls-portfolio-item{text-align:center;}
+.ls-portfolio-media{position:relative;display:block;border-radius:6px;overflow:hidden;aspect-ratio:16/10;background:#111;cursor:pointer;}
+.ls-portfolio-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.ls-portfolio-media:hover img{transform:scale(1.06);}
+.ls-portfolio-media::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,.2);opacity:0;transition:.3s;}
+.ls-portfolio-media:hover::after{opacity:1;}
+.ls-portfolio-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:10px 22px;background:rgba(255,255,255,.95);color:#1a1a1a;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;border-radius:3px;opacity:0;transition:.3s;}
+.ls-portfolio-media:hover .ls-portfolio-btn{opacity:1;}
+.ls-portfolio-title{margin-top:14px;font-size:13px;color:#444;line-height:1.55;min-height:2.8em;}
+.ls-footer{background:#fff;border-top:1px solid #eee;padding:clamp(48px,6vw,72px) 0;}
+.ls-footer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;text-align:center;}
+.ls-footer h3{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.14em;color:#1a1a1a;margin-bottom:16px;}
+.ls-footer p{font-size:13px;color:#666;line-height:1.85;}
+.ls-footer a{color:#00a8cc;text-decoration:none;}
+.ls-footer a:hover{text-decoration:underline;}
+.ls-sns{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:8px;}
+.ls-sns a{font-size:12px;font-weight:700;text-transform:uppercase;color:#333;}
+@media(max-width:1024px){.ls-portfolio-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:640px){.ls-portfolio-grid{grid-template-columns:1fr;}.ls-footer-grid{grid-template-columns:1fr;gap:28px;}}
 @media(max-width:640px){.home-menu-grid{grid-template-columns:repeat(2,1fr);}.home-preview-grid{grid-template-columns:1fr;}}
 .mk-shop-block .shop-card{border-radius:12px;border:1px solid rgba(26,21,16,.07);box-shadow:0 10px 36px rgba(26,21,16,.08);background:#fff;}
 .mk-shop-block .shop-card:hover{box-shadow:0 18px 48px rgba(26,21,16,.14);border-color:rgba(184,150,46,.35);}
@@ -951,8 +1005,8 @@ body:not(.trinity-theme):not(.magnificat-theme){--light:#F4F1EA;--light-text:#1A
 <div class="mouse-glow" id="mouseGlow"></div>
 <div class="m-backdrop" id="mBackdrop" onclick="closeMenu()"></div>
 <div class="m-drawer" id="mDrawer">
-  <a onclick="navGoShop()">쇼핑</a>
-  <a onclick="navGo('nigodemo')">드라이버</a>
+  <a onclick="navGoShop()">Shop</a>
+  <a onclick="navGo('nigodemo')">About</a>
   <a onclick="navGoIron('musashi-634','cps-graphene-7i')">아이언</a>
   <a onclick="navGo('fitting')">피팅</a>
   <a onclick="navGo('magnificat')">골프화</a>
@@ -968,13 +1022,11 @@ body:not(.trinity-theme):not(.magnificat-theme){--light:#F4F1EA;--light-text:#1A
       <div class="brand-text">MUSASHI 634<br>공식몰</div>
     </div>
     <div class="nav-links" id="navLinks">
-      <a data-page="home" onclick="navGo('home')">홈</a>
-      <a data-page="products" class="nav-shop" onclick="navGoShop()">쇼핑</a>
-      <a data-page="nigodemo" onclick="navGo('nigodemo')">드라이버</a>
-      <a onclick="navGoIron('musashi-634','cps-graphene-7i')">아이언</a>
-      <a data-page="fitting" onclick="navGo('fitting')">피팅</a>
-      <a data-page="magnificat" class="mag-nav" onclick="navGo('magnificat')">골프화</a>
-      <a data-page="partners" onclick="navGo('partners')">고객센터</a>
+      <a data-page="home" onclick="navGo('home')">Home</a>
+      <a data-page="nigodemo" onclick="navGo('nigodemo')">About</a>
+      <a data-page="products" class="nav-shop" onclick="navGoShop()">Shop</a>
+      <a data-page="fitting" onclick="navGo('fitting')">Fitting</a>
+      <a data-page="partners" onclick="navGo('partners')">Contact</a>
       <span class="nav-divider"></span>
       <a class="nav-cart nav-cart-gold" onclick="openCart()">장바구니 <span class="cart-badge" id="cartBadge">0</span></a>
       <div class="nav-util">
@@ -986,50 +1038,59 @@ body:not(.trinity-theme):not(.magnificat-theme){--light:#F4F1EA;--light-text:#1A
   </div>
 </nav>
 
-<!-- HOME · Mockup + Shop -->
+<!-- HOME · leestones.com layout · MUSASHI content -->
 <div id="page-home" class="page active">
-  <section class="mk-hero" id="homeHero">
-    <div class="mk-hero-slide active" style="background-image:url('assets/nigodemo/jehovah-nissi-luxury.jpg')"></div>
-    <div class="mk-hero-slide" style="background-image:url('assets/irons/cps-graphene/hero.jpg');background-position:center 30%;"></div>
-    <div class="mk-hero-slide" style="background-image:url('assets/series-showcase.jpg')"></div>
-    <div class="mk-hero-arrows"><button type="button" onclick="heroSlide(-1)" aria-label="이전">‹</button><button type="button" onclick="heroSlide(1)" aria-label="다음">›</button></div>
-    <div class="mk-scroll-side">SCROLL</div>
-    <div class="mk-hero-inner">
-      <p class="mk-hero-kicker" id="mkHeroKicker">JAPANESE CRAFTSMANSHIP · SINCE 1956</p>
-      <h1 id="mkHeroTitle">MUSASHI 634<br>PRECISION FORGED GOLF CLUB</h1>
-      <p class="mk-hero-lead" id="mkHeroLead">무사시634 공식몰 — 담기 · 장바구니 · 구매 문의<br>니고데모 · CPS 그래핀 · Magnificat</p>
-      <div class="mk-hero-btns">
-        <button class="btn btn-primary" onclick="navGoShop()">쇼핑하기 →</button>
-        <button class="btn btn-ghost" style="border-color:rgba(255,255,255,.35);color:#fff;" onclick="openCart()">장바구니 보기</button>
-      </div>
+  <section class="ls-hero" id="homeHero">
+    <div class="ls-hero-bg" aria-hidden="true"><img src="assets/nigodemo/jehovah-nissi-luxury.jpg" alt=""></div>
+    <div class="ls-hero-inner reveal">
+      <h1>Unleash the Power of<br><em>MUSASHI 634 PRODUCTION</em></h1>
+      <div class="ls-hero-line"></div>
+      <p class="ls-hero-sub">골프클럽 | 니고데모 드라이버 | CPS 그래핀 | 공식몰 · 피팅 · 장바구니</p>
     </div>
-    <div class="mk-hero-nav"><span id="mkHeroCounter">01</span><div class="mk-hero-dots" id="mkHeroDots"></div></div>
   </section>
 
-  <section class="home-menu mk-light"><div class="wrap reveal">
-    <div class="sec-label" style="text-align:center;margin-bottom:20px;">Menu</div>
-    <div class="home-menu-grid">
-      <button type="button" class="home-menu-btn gold" onclick="navGoShop()"><span class="icon">🛒</span><strong>전체 쇼핑</strong><span>9개 상품 · 담기·문의</span></button>
-      <button type="button" class="home-menu-btn" onclick="navGoShop('driver')"><span class="icon">🏌</span><strong>드라이버</strong><span>니고데모 · 모세</span></button>
-      <button type="button" class="home-menu-btn" onclick="navGoShop('iron')"><span class="icon">⚒</span><strong>아이언</strong><span>CPS 그래핀 · ₩189만</span></button>
-      <button type="button" class="home-menu-btn" onclick="navGoShop('wedge')"><span class="icon">◐</span><strong>웨지</strong><span>NICODEMUS</span></button>
-      <button type="button" class="home-menu-btn" onclick="navGoShop('putter')"><span class="icon">◎</span><strong>퍼터</strong><span>MLA</span></button>
-      <button type="button" class="home-menu-btn" onclick="navGo('magnificat')"><span class="icon">👟</span><strong>골프화</strong><span>Magnificat</span></button>
-    </div>
+  <section class="ls-priority"><div class="wrap reveal">
+    <h2>Your Game Is Our Priority</h2>
+    <div class="rule"></div>
+    <p class="lead">오늘도 클럽 비교하며 고민 중이신가요?</p>
+    <p>무사시634는 1956년부터 이어온 일본식 단조·특허 기술로<br>드라이버 · 아이언 · 웨지 · 골프화까지 맞춤 상담을 드립니다.</p>
+    <p>공식몰에서 담기 · 장바구니 후 이메일 구매 문의가 가능합니다.</p>
+    <button type="button" class="ls-cta-btn" onclick="navGoShop()">쇼핑 시작하기</button>
+    <div class="ls-stars" aria-hidden="true">★ ★ ★ ★ ★</div>
   </div></section>
 
-  <section class="home-preview"><div class="wrap reveal">
-    <div class="home-preview-head">
-      <div><div class="sec-label">Best</div><h2>인기 상품 미리보기</h2></div>
-      <button class="mk-products-link" style="margin-top:0;" onclick="navGoShop()">전체 쇼핑 →</button>
+  <section class="ls-portfolio" id="lsPortfolio"><div class="wrap">
+    <div class="ls-portfolio-head reveal">
+      <h2>Product Lineup for Success</h2>
+      <p>드라이버 · 아이언 · 웨지 · 퍼터 · Magnificat — watch로 상세 보기</p>
     </div>
-    <div class="home-preview-grid" id="shopBestPreview"></div>
+    <div class="ls-portfolio-grid reveal" id="lsPortfolioGrid"></div>
+    <p style="text-align:center;margin-top:32px;"><button class="mk-products-link" style="margin-top:0;font-size:14px;" onclick="navGoShop()">전체 상품 보기 →</button></p>
   </div></section>
 
-  <section class="mk-brand-teaser"><div class="wrap reveal">
-    <p>1956년부터 이어온 일본식 단조·특허 기술 — JEHOVAH NISSI, NICODEMUS, CPS Graphene</p>
-    <a onclick="navGo('nigodemo')">드라이버 · 브랜드 스토리 →</a>
-  </div></section>
+  <footer class="ls-footer"><div class="wrap">
+    <div class="ls-footer-grid reveal">
+      <div>
+        <h3>About</h3>
+        <p>인터네셔널 무사시 634 그룹<br>JEHOVAH NISSI · NICODEMUS · CPS Graphene<br>SINCE 1956 · JAPAN FORGED</p>
+        <p style="margin-top:12px;"><a style="cursor:pointer;color:#00a8cc;" onclick="navGo('nigodemo')">브랜드 · 드라이버 더보기 →</a></p>
+      </div>
+      <div>
+        <h3>Contact Us</h3>
+        <p>E-mail: <a href="mailto:paullew@hanmail.net">paullew@hanmail.net</a><br>구매·피팅·스펙 문의<br>참고가 VAT 포함 · 장바구니 후 문의</p>
+        <p style="margin-top:12px;"><button type="button" class="ls-cta-btn" style="margin-top:0;padding:12px 24px;font-size:13px;" onclick="productInquiry()">문의하기</button></p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <div class="ls-sns">
+          <a href="https://band.us/@634nicodemus" target="_blank" rel="noopener">Band</a>
+          <a style="cursor:pointer;" onclick="navGo('partners')">고객센터</a>
+          <a style="cursor:pointer;" onclick="navGoShop()">Shop</a>
+        </div>
+        <p style="margin-top:16px;font-size:12px;color:#999;">© MUSASHI 634 · musashi634.co.kr</p>
+      </div>
+    </div>
+  </footer>
 </div>
 
 <!-- NIGODEMO · Band content -->
@@ -1915,10 +1976,16 @@ function shopCardHtml(s){
   const thumbCls=s.thumbClass?' '+s.thumbClass:'';
   return`<article class="shop-card"><div class="shop-thumb${thumbCls}" onclick="shopOpenItem('${s.id}')"><img src="${s.img}" alt="${s.name}">${badge}</div><div class="shop-body"><div class="shop-cat">${s.catLabel}</div><h3 onclick="shopOpenItem('${s.id}')">${s.name}</h3><p>${s.short}</p>${shopPriceHtml(s)}<div class="shop-actions"><button type="button" class="btn btn-primary" onclick="event.stopPropagation();addToCart('${s.id}')">담기</button><button type="button" class="btn btn-ghost" onclick="event.stopPropagation();shopOpenItem('${s.id}')">상세</button></div></div></article>`;
 }
+function renderLsPortfolio(){
+  const el=document.getElementById('lsPortfolioGrid');
+  if(!el)return;
+  el.innerHTML=SHOP_ITEMS.map(s=>`<article class="ls-portfolio-item"><a class="ls-portfolio-media" href="#" onclick="event.preventDefault();shopOpenItem('${s.id}')"><img src="${s.img}" alt="${s.name}"><span class="ls-portfolio-btn">watch</span></a><p class="ls-portfolio-title">${s.name}</p></article>`).join('');
+}
 function renderShopBest(){
   const block=document.getElementById('shopBestBlock'),elProducts=document.getElementById('shopBestProducts'),elPreview=document.getElementById('shopBestPreview');
   const html=SHOP_BEST_IDS.map(id=>{const s=getShopItem(id);return s?shopCardHtml(s):'';}).join('');
   if(elPreview)elPreview.innerHTML=html;
+  renderLsPortfolio();
   if(block&&elProducts){
     if(shopFilt!=='all'){block.style.display='none';return;}
     block.style.display='';
@@ -1987,6 +2054,8 @@ function applyRoute(r){
     showPage(pg);
   }else showPage('home');
   syncCartFab();
+  document.body.classList.toggle('ls-theme',pg==='home');
+  if(pg==='home')renderLsPortfolio();
   routeApplying=false;
 }
 function navigate(r,opts={}){
@@ -2001,7 +2070,7 @@ function initRouter(){
   history.replaceState(initial,'',routeToHash(initial));
   window.addEventListener('popstate',e=>{applyRoute(e.state||parseHash());});
 }
-function initShop(){renderShopCats('shopChipsProducts');renderShopGrid('shopGridProducts','shopCountProducts','shopTitleProducts');updateCartUI();syncCartFab();}
+function initShop(){renderShopCats('shopChipsProducts');renderShopGrid('shopGridProducts','shopCountProducts','shopTitleProducts');renderLsPortfolio();updateCartUI();syncCartFab();document.body.classList.add('ls-theme');}
 function ironCardHtml(p,i){
   const cls=i.featured?'iron-card featured':'iron-card';
   const price=i.price?`<div class="ic-price">₩ ${i.price} ${i.priceOrig?`<span style="color:var(--muted);font-size:11px;text-decoration:line-through;margin-left:6px;">₩${i.priceOrig}</span>`:''}</div>`:'';
@@ -2072,7 +2141,8 @@ function resetMkHeroTimer(){clearInterval(mkHeroTimer);if(window.matchMedia('(pr
 (function initMkHero(){
   const dots=document.getElementById('mkHeroDots');
   const n=document.querySelectorAll('.mk-hero-slide').length;
-  if(dots){for(let i=0;i<n;i++){const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','슬라이드 '+(i+1));b.onclick=()=>mkHeroGo(i);dots.appendChild(b);}}
+  if(!n||!dots)return;
+  for(let i=0;i<n;i++){const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','슬라이드 '+(i+1));b.onclick=()=>mkHeroGo(i);dots.appendChild(b);}
   mkHeroRender();resetMkHeroTimer();
 })();
 function homeScroll(id){
@@ -2091,9 +2161,11 @@ function showPage(id){
   const isM=magnificatPages.includes(id);
   document.body.classList.toggle('trinity-theme',isT);
   document.body.classList.toggle('magnificat-theme',isM&&!isT);
+  document.body.classList.toggle('ls-theme',id==='home');
   window.scrollTo(0,0);
   initReveal();
   syncCartFab();
+  if(id==='home')renderLsPortfolio();
 }
 function renderProducts(){
   const list=filt==='all'?products:products.filter(p=>p.cat===filt);
